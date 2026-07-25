@@ -5,5 +5,5 @@
 > Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
 
 ```
-3
+Ich bin die kleinste Anzahl gerader Linien, die gemeinsam einen Raum begrenzen können. Mit weniger als mir bleibt alles offen. Wer bin ich?
 ```
