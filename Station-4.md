@@ -8,3 +8,9 @@
 3 - 5
 4 - 18
 ```
+
+> Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
+```
+0
+```
+
