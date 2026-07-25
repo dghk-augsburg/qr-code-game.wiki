@@ -2,7 +2,8 @@
 13 21 19 9 11 26 9 13 13 5 18
 ```
 
-> 
+> Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
+
 ```
 3
 ```
