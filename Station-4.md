@@ -9,8 +9,8 @@
 4 - 18
 ```
 
-> Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
+> Zusatzhinweis für später:
 ```
-0
+Ich bin ein Widerspruch: Ich bedeute Abwesenheit und kann doch meinen Platz füllen. Entfernt man mich aus manchen Zahlen, verliere ich meinen Wert an Größe – setzt man mich hinzu, wächst er.
 ```
 
