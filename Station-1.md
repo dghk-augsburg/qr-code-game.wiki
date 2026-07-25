@@ -6,4 +6,7 @@ Willkommen! Der erste Hinweis lautet:
 R R U D E C K
 ```
 
-??? Neun ???
+> Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
+```
+9
+```
