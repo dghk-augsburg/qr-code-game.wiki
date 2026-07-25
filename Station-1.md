@@ -6,7 +6,7 @@ Willkommen! Der erste Hinweis lautet:
 R R U D E C K
 ```
 
-> Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
+> Zusatzhinweis:
 ```
-9
+Ich bin die letzte Station einer einstelligen Zahlenreise
 ```
