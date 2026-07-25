@@ -6,4 +6,4 @@ Willkommen! Der erste Hinweis lautet:
 R R U D E C K
 ```
 
-9
+[9]
