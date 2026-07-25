@@ -2,8 +2,8 @@
 --. .-. .- ...- .. - .-. .- -..-
 ```
 
-> Vielleicht ist diese Zahl auch noch irgendwann mal nützlich:
+> Zusatzhinweis für später:
 
 ```
-2
+Ich bin die erste Zahl, die sich ohne Rest durch eine andere Zahl teilen lässt und dabei Gleichheit erzeugt.
 ```
