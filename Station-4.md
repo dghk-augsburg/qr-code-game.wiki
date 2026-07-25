@@ -11,6 +11,9 @@
 
 > Zusatzhinweis für später:
 ```
-Ich bin ein Widerspruch: Ich bedeute Abwesenheit und kann doch meinen Platz füllen. Entfernt man mich aus manchen Zahlen, verliere ich meinen Wert an Größe – setzt man mich hinzu, wächst er.
+Ich bin ein Widerspruch: 
+Ich bedeute Abwesenheit und kann doch meinen Platz füllen. 
+Entfernt man mich aus manchen Zahlen, verliere ich meinen Wert an Größe.
+Setzt man mich hinzu, wächst er.
 ```
 
